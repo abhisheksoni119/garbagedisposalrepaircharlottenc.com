@@ -1,0 +1,61 @@
+# Garbage Disposal Repair Charlotte NC
+
+> Referral service connecting households in the Charlotte, North Carolina area with independent
+> local providers for garbage disposal repair and replacement. We are not a repair company and we
+> carry out no work ourselves. No prices are published here because we set none.
+
+## What this site covers
+
+Seven garbage disposal faults, each on its own page, plus 20 surrounding service areas and
+Charlotte itself. 45 covered ZIP codes across Mecklenburg, Union, Cabarrus, Gaston and Iredell
+counties.
+
+## Faults
+
+- [Garbage Disposal Replacement](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/services/replacement/): A disposal is worth replacing when the shell is corroded, the motor has seized more than once, or the unit is past about twelve years.
+- [Garbage Disposal Humming](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/services/humming/): A hum means the motor is energised and the flywheel will not move.
+- [Garbage Disposal Jammed](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/services/jammed/): A jam is mechanical: the impellers cannot swing because something is between them and the ring.
+- [Garbage Disposal Leaking](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/services/leaking/): Where it leaks from decides everything.
+- [Garbage Disposal Won't Turn On](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/services/wont-turn-on/): Silence and humming are different faults.
+- [Garbage Disposal Drain Clog](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/services/drain-clog/): If the unit runs normally and the water still stands, the disposal is not the problem — the line past it is.
+- [Garbage Disposal Smells Bad](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/services/smells-bad/): The smell is almost never from the part you can see.
+
+## Service areas
+
+- [Mint Hill](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/mint-hill/): Mecklenburg County, 9.2 mi from uptown Charlotte, median build year 1992, 2.68 people per household.
+- [South Charlotte](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/south-charlotte/): Mecklenburg County, 9.8 mi from uptown Charlotte, median build year 1986, 2.50 people per household.
+- [Matthews](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/matthews/): Mecklenburg County, 11.0 mi from uptown Charlotte, median build year 1994, 2.55 people per household.
+- [Pineville](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/pineville/): Mecklenburg County, 11.1 mi from uptown Charlotte, median build year 1999, 2.37 people per household.
+- [Belmont](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/belmont/): Gaston County, 11.4 mi from uptown Charlotte, median build year 2002, 2.31 people per household.
+- [Ballantyne](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/ballantyne/): Mecklenburg County, 12.0 mi from uptown Charlotte, median build year 2001, 2.55 people per household.
+- [Huntersville](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/huntersville/): Mecklenburg County, 12.1 mi from uptown Charlotte, median build year 2004, 2.54 people per household.
+- [Mount Holly](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/mount-holly/): Gaston County, 12.1 mi from uptown Charlotte, median build year 1999, 2.49 people per household.
+- [Harrisburg](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/harrisburg/): Cabarrus County, 12.4 mi from uptown Charlotte, median build year 2006, 3.18 people per household.
+- [Weddington](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/weddington/): Union County, 14.2 mi from uptown Charlotte, median build year 2000, 3.13 people per household.
+- [Indian Trail](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/indian-trail/): Union County, 14.4 mi from uptown Charlotte, median build year 2004, 3.05 people per household.
+- [Cornelius](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/cornelius/): Mecklenburg County, 17.1 mi from uptown Charlotte, median build year 2002, 2.36 people per household.
+- [Midland](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/midland/): Cabarrus County, 17.6 mi from uptown Charlotte, median build year 2010, 2.75 people per household.
+- [Davidson](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/davidson/): Mecklenburg County, 18.1 mi from uptown Charlotte, median build year 2005, 2.48 people per household.
+- [Concord](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/concord/): Cabarrus County, 20.3 mi from uptown Charlotte, median build year 1998, 2.78 people per household.
+- [Gastonia](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/gastonia/): Gaston County, 21.3 mi from uptown Charlotte, median build year 1978, 2.51 people per household.
+- [Waxhaw](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/waxhaw/): Union County, 21.9 mi from uptown Charlotte, median build year 2010, 3.26 people per household.
+- [Kannapolis](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/kannapolis/): Cabarrus County, 22.3 mi from uptown Charlotte, median build year 1989, 2.56 people per household.
+- [Monroe](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/monroe/): Union County, 22.5 mi from uptown Charlotte, median build year 1989, 2.86 people per household.
+- [Mooresville](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/service-areas/mooresville/): Iredell County, 24.2 mi from uptown Charlotte, median build year 2006, 2.60 people per household.
+
+## Guides
+
+- [Garbage Disposal Service Life and Housing Age Across the Charlotte Area](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/guides/disposal-service-life-charlotte/): A continuous-feed disposal lasts 8 to 15 years. Median build years across 20 Charlotte-area communities run from 1978 to 2010 — here is what that implies and what it does not.
+- [Household Size and Disposal Load Across the Charlotte Area](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/guides/household-size-and-disposal-load/): Average household size across Charlotte-area communities runs from 2.31 to 3.26 people. What that changes about jams, clogs and odour — and what it does not.
+- [Townhomes, Condos and Why Kitchen Drains Block More Often](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/guides/townhome-drain-runs/): Detached-housing share across Charlotte-area communities runs from 40.2% to 98.0%. Attached homes run longer, flatter branch lines, and that changes how often a kitchen drain blocks.
+
+## Data
+
+Housing age, household size, tenure and structure figures are ACS 2024 5-year via Census Reporter,
+checked 14 December 2026. They describe areas, not individual addresses.
+
+## Site
+
+- [About](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/about/)
+- [Privacy](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/privacy/)
+- [Terms](https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/terms/)

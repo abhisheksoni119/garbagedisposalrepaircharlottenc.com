@@ -1,0 +1,918 @@
+[
+ {
+  "name": "Belmont",
+  "county": "Gaston",
+  "zips": [
+   "28012"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28012": 42
+  },
+  "lat": 35.244,
+  "lng": -81.044,
+  "dist": 11.4,
+  "pop": 15546,
+  "hh": 6387,
+  "owner": 4517,
+  "income": 94883,
+  "medyear": 2002,
+  "value": 395000,
+  "hu": 6726,
+  "det": 4927,
+  "att": 486,
+  "pre80": 30.7,
+  "new2010": 35.9,
+  "avghh": 2.31,
+  "acceptable": [],
+  "ownpct": 70.7,
+  "detpct": 73.3,
+  "lead": "smells-bad",
+  "leadz": 1.28,
+  "scores": {
+   "replacement": 0.71,
+   "humming": 0.12,
+   "jammed": -1.28,
+   "drain-clog": -0.13,
+   "leaking": -0.43,
+   "wont-turn-on": 0.84,
+   "smells-bad": 1.28
+  }
+ },
+ {
+  "name": "Charlotte",
+  "county": "Mecklenburg",
+  "zips": [
+   "28202",
+   "28203",
+   "28204",
+   "28205",
+   "28206",
+   "28207",
+   "28208",
+   "28209",
+   "28210",
+   "28211",
+   "28212",
+   "28213",
+   "28214",
+   "28215",
+   "28216",
+   "28217",
+   "28226",
+   "28227",
+   "28262",
+   "28269",
+   "28270",
+   "28273",
+   "28277",
+   "28278"
+  ],
+  "payout": 49.28,
+  "payouts": {
+   "28202": 36.96,
+   "28203": 46.2,
+   "28204": 42,
+   "28205": 42,
+   "28206": 49.28,
+   "28207": 42,
+   "28208": 25.2,
+   "28209": 42,
+   "28210": 42,
+   "28211": 42,
+   "28212": 49.28,
+   "28213": 31.5,
+   "28214": 23.87,
+   "28215": 42,
+   "28216": 29.75,
+   "28217": 17.89,
+   "28226": 42,
+   "28227": 42,
+   "28262": 31.5,
+   "28269": 48.72,
+   "28270": 42,
+   "28273": 42,
+   "28277": 47.25,
+   "28278": 42
+  },
+  "lat": 35.229,
+  "lng": -80.8419,
+  "dist": 0.1,
+  "pop": 903844,
+  "hh": 368788,
+  "owner": 188109,
+  "income": 82068,
+  "medyear": 1995,
+  "value": 385700,
+  "hu": 399305,
+  "det": 203927,
+  "att": 36806,
+  "pre80": 27.9,
+  "new2010": 21.5,
+  "avghh": 2.41,
+  "acceptable": [
+   "Mint Hill"
+  ],
+  "ownpct": 51.0,
+  "detpct": 51.1,
+  "lead": "humming",
+  "leadz": 1.69,
+  "scores": {
+   "replacement": 0.5,
+   "humming": 1.69,
+   "jammed": -0.92,
+   "drain-clog": 1.43,
+   "leaking": 0.44,
+   "wont-turn-on": -0.51,
+   "smells-bad": 0.92
+  }
+ },
+ {
+  "name": "Concord",
+  "county": "Cabarrus",
+  "zips": [
+   "28025",
+   "28027"
+  ],
+  "payout": 48.55,
+  "payouts": {
+   "28025": 48.55,
+   "28027": 45.67
+  },
+  "lat": 35.3716,
+  "lng": -80.53,
+  "dist": 20.3,
+  "pop": 108719,
+  "hh": 38669,
+  "owner": 25226,
+  "income": 86921,
+  "medyear": 1998,
+  "value": 353700,
+  "hu": 43142,
+  "det": 31209,
+  "att": 1433,
+  "pre80": 27.5,
+  "new2010": 24.5,
+  "avghh": 2.78,
+  "acceptable": [
+   "Kannapolis"
+  ],
+  "ownpct": 65.2,
+  "detpct": 72.3,
+  "lead": "humming",
+  "leadz": 1.01,
+  "scores": {
+   "replacement": 0.48,
+   "humming": 1.01,
+   "jammed": 0.43,
+   "drain-clog": -0.06,
+   "leaking": 0.07,
+   "wont-turn-on": -0.23,
+   "smells-bad": -0.43
+  }
+ },
+ {
+  "name": "Cornelius",
+  "county": "Mecklenburg",
+  "zips": [
+   "28031"
+  ],
+  "payout": 46.2,
+  "payouts": {
+   "28031": 46.2
+  },
+  "lat": 35.4733,
+  "lng": -80.8726,
+  "dist": 17.1,
+  "pop": 32783,
+  "hh": 13884,
+  "owner": 9650,
+  "income": 113767,
+  "medyear": 2002,
+  "value": 559400,
+  "hu": 14956,
+  "det": 9042,
+  "att": 1375,
+  "pre80": 7.8,
+  "new2010": 23.1,
+  "avghh": 2.36,
+  "acceptable": [],
+  "ownpct": 69.5,
+  "detpct": 60.5,
+  "lead": "smells-bad",
+  "leadz": 1.1,
+  "scores": {
+   "replacement": -0.97,
+   "humming": 0.12,
+   "jammed": -1.1,
+   "drain-clog": 0.77,
+   "leaking": -0.43,
+   "wont-turn-on": -0.36,
+   "smells-bad": 1.1
+  }
+ },
+ {
+  "name": "Davidson",
+  "county": "Mecklenburg",
+  "zips": [
+   "28036"
+  ],
+  "payout": 63,
+  "payouts": {
+   "28036": 63
+  },
+  "lat": 35.4858,
+  "lng": -80.794,
+  "dist": 18.1,
+  "pop": 15660,
+  "hh": 5589,
+  "owner": 4473,
+  "income": 166556,
+  "medyear": 2005,
+  "value": 687700,
+  "hu": 6294,
+  "det": 3997,
+  "att": 1034,
+  "pre80": 10.5,
+  "new2010": 36.6,
+  "avghh": 2.48,
+  "acceptable": [
+   "Kannapolis"
+  ],
+  "ownpct": 80.0,
+  "detpct": 63.5,
+  "lead": "wont-turn-on",
+  "leadz": 0.9,
+  "scores": {
+   "replacement": -0.78,
+   "humming": -0.56,
+   "jammed": -0.67,
+   "drain-clog": 0.56,
+   "leaking": -0.81,
+   "wont-turn-on": 0.9,
+   "smells-bad": 0.67
+  }
+ },
+ {
+  "name": "Gastonia",
+  "county": "Gaston",
+  "zips": [
+   "28052",
+   "28054",
+   "28056"
+  ],
+  "payout": 48.28,
+  "payouts": {
+   "28052": 42,
+   "28054": 42,
+   "28056": 48.28
+  },
+  "lat": 35.2449,
+  "lng": -81.2194,
+  "dist": 21.3,
+  "pop": 82884,
+  "hh": 32378,
+  "owner": 17555,
+  "income": 64059,
+  "medyear": 1978,
+  "value": 277600,
+  "hu": 35337,
+  "det": 23888,
+  "att": 1331,
+  "pre80": 52.4,
+  "new2010": 12.8,
+  "avghh": 2.51,
+  "acceptable": [],
+  "ownpct": 54.2,
+  "detpct": 67.6,
+  "lead": "leaking",
+  "leadz": 2.56,
+  "scores": {
+   "replacement": 2.31,
+   "humming": -2.13,
+   "jammed": -0.56,
+   "drain-clog": 0.27,
+   "leaking": 2.56,
+   "wont-turn-on": -1.32,
+   "smells-bad": 0.56
+  }
+ },
+ {
+  "name": "Harrisburg",
+  "county": "Cabarrus",
+  "zips": [
+   "28075"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28075": 42
+  },
+  "lat": 35.3247,
+  "lng": -80.6594,
+  "dist": 12.4,
+  "pop": 19633,
+  "hh": 6176,
+  "owner": 5652,
+  "income": 148254,
+  "medyear": 2006,
+  "value": 478000,
+  "hu": 6571,
+  "det": 5814,
+  "att": 642,
+  "pre80": 8.7,
+  "new2010": 34.7,
+  "avghh": 3.18,
+  "acceptable": [],
+  "ownpct": 91.5,
+  "detpct": 88.5,
+  "lead": "jammed",
+  "leadz": 1.88,
+  "scores": {
+   "replacement": -0.91,
+   "humming": -0.78,
+   "jammed": 1.88,
+   "drain-clog": -1.2,
+   "leaking": -0.93,
+   "wont-turn-on": 0.72,
+   "smells-bad": -1.88
+  }
+ },
+ {
+  "name": "Huntersville",
+  "county": "Mecklenburg",
+  "zips": [
+   "28078"
+  ],
+  "payout": 29.53,
+  "payouts": {
+   "28078": 29.53
+  },
+  "lat": 35.4011,
+  "lng": -80.8695,
+  "dist": 12.1,
+  "pop": 63969,
+  "hh": 25055,
+  "owner": 17962,
+  "income": 120516,
+  "medyear": 2004,
+  "value": 472900,
+  "hu": 25913,
+  "det": 19333,
+  "att": 1665,
+  "pre80": 7.3,
+  "new2010": 31.9,
+  "avghh": 2.54,
+  "acceptable": [],
+  "ownpct": 71.7,
+  "detpct": 74.6,
+  "lead": "wont-turn-on",
+  "leadz": 0.46,
+  "scores": {
+   "replacement": -1.01,
+   "humming": -0.33,
+   "jammed": -0.45,
+   "drain-clog": -0.22,
+   "leaking": -0.68,
+   "wont-turn-on": 0.46,
+   "smells-bad": 0.45
+  }
+ },
+ {
+  "name": "Indian Trail",
+  "county": "Union",
+  "zips": [
+   "28079"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28079": 42
+  },
+  "lat": 35.0831,
+  "lng": -80.6597,
+  "dist": 14.4,
+  "pop": 42036,
+  "hh": 13796,
+  "owner": 10776,
+  "income": 108483,
+  "medyear": 2004,
+  "value": 385000,
+  "hu": 14576,
+  "det": 12958,
+  "att": 333,
+  "pre80": 8.5,
+  "new2010": 28.0,
+  "avghh": 3.05,
+  "acceptable": [
+   "Lake Park"
+  ],
+  "ownpct": 78.1,
+  "detpct": 88.9,
+  "lead": "jammed",
+  "leadz": 1.41,
+  "scores": {
+   "replacement": -0.92,
+   "humming": -0.33,
+   "jammed": 1.41,
+   "drain-clog": -1.22,
+   "leaking": -0.68,
+   "wont-turn-on": 0.1,
+   "smells-bad": -1.41
+  }
+ },
+ {
+  "name": "Kannapolis",
+  "county": "Cabarrus",
+  "zips": [
+   "28081"
+  ],
+  "payout": 47.73,
+  "payouts": {
+   "28081": 47.73
+  },
+  "lat": 35.502,
+  "lng": -80.6359,
+  "dist": 22.3,
+  "pop": 57890,
+  "hh": 22509,
+  "owner": 14777,
+  "income": 73836,
+  "medyear": 1989,
+  "value": 276400,
+  "hu": 25395,
+  "det": 19631,
+  "att": 548,
+  "pre80": 44.2,
+  "new2010": 24.3,
+  "avghh": 2.56,
+  "acceptable": [],
+  "ownpct": 65.6,
+  "detpct": 77.3,
+  "lead": "replacement",
+  "leadz": 1.7,
+  "scores": {
+   "replacement": 1.7,
+   "humming": 0.34,
+   "jammed": -0.37,
+   "drain-clog": -0.41,
+   "leaking": 1.19,
+   "wont-turn-on": -0.25,
+   "smells-bad": 0.37
+  }
+ },
+ {
+  "name": "Matthews",
+  "county": "Mecklenburg",
+  "zips": [
+   "28105"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28105": 42
+  },
+  "lat": 35.1149,
+  "lng": -80.705,
+  "dist": 11.0,
+  "pop": 30577,
+  "hh": 11864,
+  "owner": 7643,
+  "income": 108611,
+  "medyear": 1994,
+  "value": 445100,
+  "hu": 12588,
+  "det": 7791,
+  "att": 476,
+  "pre80": 18.1,
+  "new2010": 20.9,
+  "avghh": 2.55,
+  "acceptable": [],
+  "ownpct": 64.4,
+  "detpct": 61.9,
+  "lead": "humming",
+  "leadz": 1.46,
+  "scores": {
+   "replacement": -0.22,
+   "humming": 1.46,
+   "jammed": -0.41,
+   "drain-clog": 0.67,
+   "leaking": 0.57,
+   "wont-turn-on": -0.56,
+   "smells-bad": 0.41
+  }
+ },
+ {
+  "name": "Midland",
+  "county": "Cabarrus",
+  "zips": [
+   "28107"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28107": 42
+  },
+  "lat": 35.2477,
+  "lng": -80.5319,
+  "dist": 17.6,
+  "pop": 4860,
+  "hh": 1767,
+  "owner": 1482,
+  "income": 101477,
+  "medyear": 2010,
+  "value": 369100,
+  "hu": 1788,
+  "det": 1555,
+  "att": 70,
+  "pre80": 16.7,
+  "new2010": 49.2,
+  "avghh": 2.75,
+  "acceptable": [],
+  "ownpct": 83.9,
+  "detpct": 87.0,
+  "lead": "wont-turn-on",
+  "leadz": 2.08,
+  "scores": {
+   "replacement": -0.32,
+   "humming": -1.68,
+   "jammed": 0.32,
+   "drain-clog": -1.09,
+   "leaking": -1.43,
+   "wont-turn-on": 2.08,
+   "smells-bad": -0.32
+  }
+ },
+ {
+  "name": "Mint Hill",
+  "county": "Mecklenburg",
+  "zips": [
+   "28227"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28227": 42
+  },
+  "lat": 35.1936,
+  "lng": -80.6846,
+  "dist": 9.2,
+  "pop": 27556,
+  "hh": 10262,
+  "owner": 8536,
+  "income": 100860,
+  "medyear": 1992,
+  "value": 428900,
+  "hu": 10820,
+  "det": 9336,
+  "att": 632,
+  "pre80": 28.7,
+  "new2010": 17.1,
+  "avghh": 2.68,
+  "acceptable": [
+   "Mint Hill"
+  ],
+  "ownpct": 83.2,
+  "detpct": 86.3,
+  "lead": "humming",
+  "leadz": 1.01,
+  "scores": {
+   "replacement": 0.56,
+   "humming": 1.01,
+   "jammed": 0.06,
+   "drain-clog": -1.04,
+   "leaking": 0.82,
+   "wont-turn-on": -0.92,
+   "smells-bad": -0.06
+  }
+ },
+ {
+  "name": "Monroe",
+  "county": "Union",
+  "zips": [
+   "28110",
+   "28112"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28110": 42,
+   "28112": 42
+  },
+  "lat": 35.0178,
+  "lng": -80.5372,
+  "dist": 22.5,
+  "pop": 36759,
+  "hh": 12620,
+  "owner": 7771,
+  "income": 72540,
+  "medyear": 1989,
+  "value": 309100,
+  "hu": 13469,
+  "det": 9610,
+  "att": 640,
+  "pre80": 39.5,
+  "new2010": 11.8,
+  "avghh": 2.86,
+  "acceptable": [
+   "Unionville"
+  ],
+  "ownpct": 61.6,
+  "detpct": 71.3,
+  "lead": "replacement",
+  "leadz": 1.36,
+  "scores": {
+   "replacement": 1.36,
+   "humming": 0.34,
+   "jammed": 0.72,
+   "drain-clog": 0.01,
+   "leaking": 1.19,
+   "wont-turn-on": -1.41,
+   "smells-bad": -0.72
+  }
+ },
+ {
+  "name": "Mooresville",
+  "county": "Iredell",
+  "zips": [
+   "28115",
+   "28117"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28115": 42,
+   "28117": 42
+  },
+  "lat": 35.5774,
+  "lng": -80.8226,
+  "dist": 24.2,
+  "pop": 52381,
+  "hh": 20009,
+  "owner": 11668,
+  "income": 89647,
+  "medyear": 2006,
+  "value": 390900,
+  "hu": 21657,
+  "det": 13039,
+  "att": 1856,
+  "pre80": 13.6,
+  "new2010": 37.7,
+  "avghh": 2.6,
+  "acceptable": [],
+  "ownpct": 58.3,
+  "detpct": 60.2,
+  "lead": "wont-turn-on",
+  "leadz": 1.0,
+  "scores": {
+   "replacement": -0.55,
+   "humming": -0.78,
+   "jammed": -0.23,
+   "drain-clog": 0.79,
+   "leaking": -0.93,
+   "wont-turn-on": 1.0,
+   "smells-bad": 0.23
+  }
+ },
+ {
+  "name": "Mount Holly",
+  "county": "Gaston",
+  "zips": [
+   "28120"
+  ],
+  "payout": 19.42,
+  "payouts": {
+   "28120": 19.42
+  },
+  "lat": 35.3119,
+  "lng": -81.0306,
+  "dist": 12.1,
+  "pop": 18208,
+  "hh": 7307,
+  "owner": 5028,
+  "income": 79385,
+  "medyear": 1999,
+  "value": 337800,
+  "hu": 7598,
+  "det": 5690,
+  "att": 631,
+  "pre80": 31.9,
+  "new2010": 25.3,
+  "avghh": 2.49,
+  "acceptable": [
+   "Mt Holly"
+  ],
+  "ownpct": 68.8,
+  "detpct": 74.9,
+  "lead": "replacement",
+  "leadz": 0.8,
+  "scores": {
+   "replacement": 0.8,
+   "humming": 0.79,
+   "jammed": -0.63,
+   "drain-clog": -0.24,
+   "leaking": -0.06,
+   "wont-turn-on": -0.15,
+   "smells-bad": 0.63
+  }
+ },
+ {
+  "name": "Pineville",
+  "county": "Mecklenburg",
+  "zips": [
+   "28134"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28134": 42
+  },
+  "lat": 35.0709,
+  "lng": -80.8859,
+  "dist": 11.1,
+  "pop": 11055,
+  "hh": 4634,
+  "owner": 2266,
+  "income": 69354,
+  "medyear": 1999,
+  "value": 395100,
+  "hu": 5061,
+  "det": 2033,
+  "att": 737,
+  "pre80": 17.5,
+  "new2010": 27.7,
+  "avghh": 2.37,
+  "acceptable": [],
+  "ownpct": 48.9,
+  "detpct": 40.2,
+  "lead": "drain-clog",
+  "leadz": 2.19,
+  "scores": {
+   "replacement": -0.26,
+   "humming": 0.79,
+   "jammed": -1.07,
+   "drain-clog": 2.19,
+   "leaking": -0.06,
+   "wont-turn-on": 0.07,
+   "smells-bad": 1.07
+  }
+ },
+ {
+  "name": "Waxhaw",
+  "county": "Union",
+  "zips": [
+   "28173"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28173": 42
+  },
+  "lat": 34.9251,
+  "lng": -80.7278,
+  "dist": 21.9,
+  "pop": 22275,
+  "hh": 6815,
+  "owner": 5656,
+  "income": 131894,
+  "medyear": 2010,
+  "value": 549400,
+  "hu": 7084,
+  "det": 6165,
+  "att": 492,
+  "pre80": 7.1,
+  "new2010": 48.8,
+  "avghh": 3.26,
+  "acceptable": [
+   "Marvin"
+  ],
+  "ownpct": 83.0,
+  "detpct": 87.0,
+  "lead": "jammed",
+  "leadz": 2.17,
+  "scores": {
+   "replacement": -1.03,
+   "humming": -1.68,
+   "jammed": 2.17,
+   "drain-clog": -1.09,
+   "leaking": -1.43,
+   "wont-turn-on": 2.04,
+   "smells-bad": -2.17
+  }
+ },
+ {
+  "name": "Weddington",
+  "county": "Union",
+  "zips": [
+   "28104"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28104": 42
+  },
+  "lat": 35.0604,
+  "lng": -80.6958,
+  "dist": 14.2,
+  "pop": 13805,
+  "hh": 4417,
+  "owner": 4199,
+  "income": 190766,
+  "medyear": 2000,
+  "value": 824100,
+  "hu": 4583,
+  "det": 4490,
+  "att": 12,
+  "pre80": 7.1,
+  "new2010": 26.3,
+  "avghh": 3.13,
+  "acceptable": [
+   "Stallings",
+   "Weddington",
+   "Wesley Chapel"
+  ],
+  "ownpct": 95.1,
+  "detpct": 98.0,
+  "lead": "jammed",
+  "leadz": 1.7,
+  "scores": {
+   "replacement": -1.03,
+   "humming": 0.57,
+   "jammed": 1.7,
+   "drain-clog": -1.86,
+   "leaking": -0.18,
+   "wont-turn-on": -0.06,
+   "smells-bad": -1.7
+  }
+ },
+ {
+  "name": "Ballantyne",
+  "county": "Mecklenburg",
+  "zips": [
+   "28277"
+  ],
+  "payout": 47.25,
+  "payouts": {
+   "28277": 47.25
+  },
+  "lat": 35.0552,
+  "lng": -80.8195,
+  "dist": 12.0,
+  "pop": 73882,
+  "hh": 28944,
+  "owner": 17638,
+  "income": 128627,
+  "medyear": 2001,
+  "value": 560600,
+  "hu": 30335,
+  "det": 16272,
+  "att": 4711,
+  "pre80": 4.5,
+  "new2010": 20.8,
+  "avghh": 2.55,
+  "acceptable": [],
+  "ownpct": 60.9,
+  "detpct": 53.6,
+  "lead": "drain-clog",
+  "leadz": 1.25,
+  "scores": {
+   "replacement": -1.22,
+   "humming": 0.34,
+   "jammed": -0.41,
+   "drain-clog": 1.25,
+   "leaking": -0.31,
+   "wont-turn-on": -0.57,
+   "smells-bad": 0.41
+  }
+ },
+ {
+  "name": "South Charlotte",
+  "county": "Mecklenburg",
+  "zips": [
+   "28226"
+  ],
+  "payout": 42,
+  "payouts": {
+   "28226": 42
+  },
+  "lat": 35.0869,
+  "lng": -80.8167,
+  "dist": 9.8,
+  "pop": 39381,
+  "hh": 15651,
+  "owner": 10584,
+  "income": 118606,
+  "medyear": 1986,
+  "value": 617600,
+  "hu": 16752,
+  "det": 10433,
+  "att": 1812,
+  "pre80": 31.7,
+  "new2010": 6.9,
+  "avghh": 2.5,
+  "acceptable": [],
+  "ownpct": 67.6,
+  "detpct": 62.3,
+  "lead": "leaking",
+  "leadz": 1.56,
+  "scores": {
+   "replacement": 0.78,
+   "humming": -0.33,
+   "jammed": -0.59,
+   "drain-clog": 0.64,
+   "leaking": 1.56,
+   "wont-turn-on": -1.87,
+   "smells-bad": 0.59
+  }
+ }
+]

@@ -1,27 +1,27 @@
 # garbagedisposalrepaircharlottenc
 
 Static referral site for garbage disposal repair in Charlotte, NC.
-**Live:** https://abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com/
+**Live:** https://garbagedisposalrepaircharlottenc.pages.dev/
 
 No domain is registered. The name is the keyword with the spaces removed, and the
 site is served from the free GitHub Pages subdomain — see `claude/HOST-MAP.md`.
 
 ## Layout
 
-    docs/   the built site   <- GitHub Pages serves this (Settings > Pages > main, /docs)
+    dist/   the built site   <- Cloudflare Pages build output directory
     src/    the generator
 
-`.nojekyll` sits in `docs/` so GitHub Pages serves the files as-is instead of
-running Jekyll over them.
+Cloudflare Pages, Git-connected to this repo on `main`. Pushing to `main`
+redeploys automatically; rollback is one click in the Deployments tab.
 
 ## Rebuilding
 
     cd src
-    TARGET=free FREE_HOST="abhisheksoni119.github.io/garbagedisposalrepaircharlottenc.com" \
-      OUTDIR=../docs python3 build.py
+    TARGET=free FREE_HOST="garbagedisposalrepaircharlottenc.pages.dev" \
+      OUTDIR=../dist python3 build.py
     python3 check_compliance.py      # banned words, forms, links, schema, headings
     python3 check_quality.py         # duplication bands, Jaccard, interlinking
-    python3 check_ui.py              # needs: python3 -m http.server 8777 --directory ../docs
+    python3 check_ui.py              # needs: python3 -m http.server 8777 --directory ../dist
 
 ### The TARGET switch
 

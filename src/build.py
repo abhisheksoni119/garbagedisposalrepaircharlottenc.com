@@ -956,6 +956,14 @@ def build_assets():
     w("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n"
                   "  X-Frame-Options: SAMEORIGIN\n")
 
+    # --- Search engine ownership files -----------------------------------
+    # Written here, beside robots.txt and llms.txt, so no rebuild can drop
+    # them. Removing either one un-verifies the property.
+    if not NOINDEX:
+        w(GSC_HTML_FILE, "google-site-verification: " + GSC_HTML_FILE)
+        w("BingSiteAuth.xml",
+          '<?xml version="1.0"?>\n<users>\n  <user>%s</user>\n</users>' % BING_TOKEN)
+
 # --- build-time assertions on the frame pools themselves (INTERLINKING.md) ---
 # A placeholder may open a sentence only if its value is always capitalised.
 CAPS   = {"t", "a1", "a2", "nm", "city"}            # place names

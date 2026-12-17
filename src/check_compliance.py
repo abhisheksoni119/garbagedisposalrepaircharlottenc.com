@@ -7,9 +7,14 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dist")
 fails, warns = [], []
 
 def pages():
+    # Google's ownership file ends in .html but is NOT a content page: its
+    # body is fixed by Google and must not be touched. Auditing it as a page
+    # produces six guaranteed false failures (no h1/title/canonical/etc).
+    from site_conf import GSC_HTML_FILE
+    NOT_PAGES = {GSC_HTML_FILE}
     for d, _, fs in os.walk(ROOT):
         for f in sorted(fs):
-            if f.endswith(".html"):
+            if f.endswith(".html") and f not in NOT_PAGES:
                 p = os.path.join(d, f)
                 yield os.path.relpath(p, ROOT), open(p, encoding="utf-8").read()
 

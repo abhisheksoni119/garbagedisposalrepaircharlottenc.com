@@ -65,6 +65,15 @@ PAL = {
 FONT_DISPLAY = "Archivo"
 FONT_BODY    = "IBM Plex Sans"
 
+# --- Search engine verification -----------------------------------------
+# Tied to the URL-prefix properties on the free host, both under
+# forcanvause3@gmail.com. A Domain property / DNS TXT is impossible here:
+# the site lives on *.pages.dev and we do not control that zone.
+# "To stay verified, don't remove these, even after verification succeeds."
+GSC_HTML_FILE = "google1790a9333fe7494b.html"   # Google HTML-file method
+GSC_META      = "dFH09zY_1uBRWm5LO3k7bfArYKGzgP2rCw9kTDDFkrY"   # Google HTML-tag method
+BING_TOKEN    = "C84AEE117E3E357E4A6C62687073FA65"   # Bing XML file + msvalidate.01
+
 # Compliance: anything here appearing in built output fails the build.
 BANNED = [
     "24/7", "24-7", "24 hour", "24-hour", "around the clock",

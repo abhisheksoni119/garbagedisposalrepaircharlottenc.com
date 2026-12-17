@@ -124,6 +124,11 @@ def page(depth, title, desc, canon, body, schema_nodes, services, area_bands, ne
     graph = {"@context": "https://schema.org", "@graph": schema_nodes}
     robots = ("noindex,nofollow" if NOINDEX
               else "index,follow,max-snippet:-1,max-image-preview:large")
+    # Search-console ownership. Omitted from staging builds, which are not
+    # the verified host and must not claim to be.
+    verify = "" if NOINDEX else (
+        '<meta name="google-site-verification" content="%s">'
+        '<meta name="msvalidate.01" content="%s">' % (attr(GSC_META), attr(BING_TOKEN)))
     return (
      '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
      '<meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -132,7 +137,7 @@ def page(depth, title, desc, canon, body, schema_nodes, services, area_bands, ne
      '<link rel="canonical" href="%(canon)s">'
      '<meta property="og:title" content="%(title)s"><meta property="og:description" content="%(desc)s">'
      '<meta property="og:type" content="website"><meta property="og:url" content="%(canon)s">'
-     '<meta name="robots" content="%(robots)s">'
+     '<meta name="robots" content="%(robots)s">%(verify)s'
      '<link rel="icon" href="%(r)sfavicon.svg" type="image/svg+xml">'
      '<link rel="preconnect" href="https://fonts.googleapis.com">'
      '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -143,6 +148,7 @@ def page(depth, title, desc, canon, body, schema_nodes, services, area_bands, ne
      '%(hdr)s%(drw)s<main id="main">%(body)s</main>%(ftr)s%(stk)s%(top)s'
      '<script>%(js)s<' + '/script></body></html>'
     ) % {"title": attr(title), "desc": attr(desc), "canon": attr(canon), "r": r, "robots": robots,
+        "verify": verify,
          "css": CSS, "extra": extra_head, "ldj": ld(graph),
          "hdr": header(r), "drw": drawer(r, services, area_bands),
          "body": body, "ftr": footer(r, services, nearest, n_areas),
